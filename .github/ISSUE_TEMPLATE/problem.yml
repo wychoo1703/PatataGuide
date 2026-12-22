@@ -1,0 +1,23 @@
+name: Problem beim Questen melden
+description: Falsche Quests, Laufwege, Pfeilprobleme oder Bedienungsfehler melden.
+title: "[Problem] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Oeffne im Addon den Feedbackknopf am aktuellen Schritt oder `/pg feedback`.
+        Beschreibe das Problem und kopiere den Bericht hierher. Der Bericht wird nicht automatisch gesendet.
+  - type: textarea
+    id: report
+    attributes:
+      label: Feedbackbericht
+      description: Bericht aus PatataGuide einfuegen. Falls das Addon nicht startet, Fehler und Addon-/Clientversion beschreiben.
+      placeholder: "PatataGuide Feedback v1 ..."
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: screenshot
+    attributes:
+      label: Screenshots oder weitere Hinweise
+      description: Optional Bilder hier einfuegen oder anhaengen. Persoenliche Angaben vorher entfernen.

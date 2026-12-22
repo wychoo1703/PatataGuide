@@ -1,0 +1,21 @@
+name: Verbesserung vorschlagen
+description: Ideen fuer Guide, Routen oder Bedienung einreichen.
+title: "[Idee] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Mit `/pg feedback` und der Kategorie Idee kannst du einen Bericht zum aktuellen Schritt erstellen.
+        Beschreibe, was dir fehlt und wie es dir beim Spielen helfen wuerde.
+  - type: textarea
+    id: report
+    attributes:
+      label: Vorschlag oder Feedbackbericht
+      description: Bericht aus dem Addon einfuegen oder die Idee direkt beschreiben.
+    validations:
+      required: true
+  - type: textarea
+    id: screenshot
+    attributes:
+      label: Beispiel oder Screenshot
+      description: Optional Bilder oder Beispiele ergaenzen.
