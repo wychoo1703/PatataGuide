@@ -1,0 +1,25 @@
+# PatataGuide – Feedback
+
+Hier sammeln wir Probleme und Verbesserungsvorschläge zu PatataGuide, dem Horde-Questguide für WoW Forever.
+
+## Problem oder Idee melden
+
+1. Klicke im Addon beim betroffenen Schritt auf **Feedback** oder verwende `/pg feedback`.
+2. Wähle eine Kategorie und beschreibe kurz, was passiert ist beziehungsweise was du verbessern möchtest.
+3. Klicke auf **Bericht markieren** und kopiere den Text mit **Strg+C**.
+4. Öffne in diesem Repository **Issues → New issue**, wähle das passende Formular und füge den Bericht ein.
+5. Hänge bei Darstellungs- oder Pfeilproblemen möglichst einen Screenshot an.
+
+Falls das Addon nicht startet, kannst du auch ohne Bericht eine Meldung mit Fehlerbeschreibung und Addon-/Clientversion erstellen. Entferne persönliche Angaben aus Freitext und Screenshots, bevor du sie öffentlich teilst.
+
+Der Bericht enthält die beim Öffnen erfasste Quest- und UI-Diagnose. Er wird nicht automatisch übertragen. Der Wegweiser wird durch das separate Addon ZugZugGo bereitgestellt; dessen Status wird im Bericht mit aufgeführt.
+
+## Was besonders hilft
+
+- **Quests:** Wo blieb der Guide hängen? War die Quest bereits erledigt oder nicht verfügbar?
+- **Laufwege:** Welcher Umweg entstand, und welche bessere Verbindung hast du gefunden?
+- **Pfeil:** An welcher Brücke, Höhle oder Geländestelle stimmt der Weg nicht?
+- **Bedienung:** Welche Einstellung, Fenstergröße oder Schriftgröße war betroffen?
+- **Ideen:** Was möchtest du erreichen, und wie würde die Änderung beim Spielen helfen?
+
+Dieses Repository dient dem Feedback. Es enthält keine fremden Addons und keine kostenpflichtigen Guides.
