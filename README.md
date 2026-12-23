@@ -4,9 +4,11 @@ Hier sammeln wir Probleme und Verbesserungsvorschläge zu PatataGuide, dem Horde
 
 ## Öffentliche Beta und Quellcode
 
-Die erste öffentliche Beta ist **0.12.2**. Die [CurseForge-Projektseite](https://www.curseforge.com/wow/addons/patataguide) wird nach Freigabe durch CurseForge verfügbar. Für den Geländewegweiser wird [ZugZugGo](https://www.curseforge.com/wow/addons/zugzuggo) benötigt.
+Die erste öffentliche Beta ist **0.12.3**. Die [CurseForge-Projektseite](https://www.curseforge.com/wow/addons/patataguide) wird nach Freigabe durch CurseForge verfügbar. Für den Geländewegweiser wird [ZugZugGo](https://www.curseforge.com/wow/addons/zugzuggo) benötigt.
 
-Der vollständige [Quellstand 0.12.2](./PatataGuide-0.12.2-source.zip) enthält den lesbaren Lua-Code, Tests, Werkzeuge sowie die exakten Eingabedaten und Generatoren für die Questtabellen. Entpacke das Archiv und lies die enthaltene README für Build und Tests. Das Quellarchiv ist kein Paket zur direkten Installation durch einen Addon-Manager.
+**0.12.3 korrigiert die Questautomatik:** Nur der aktuelle Guide-Schritt und seine ausdrücklich gebündelten Quests werden automatisch angenommen oder abgegeben. Andere und spätere Quests bleiben manuell; eine Beuteauswahl wird nie automatisch getroffen. 0.12.2 ist überholt. Nach dem Update `/reload` ausführen.
+
+Der vollständige [Quellstand 0.12.3](./PatataGuide-0.12.3-source.zip) enthält den lesbaren Lua-Code, Tests, Werkzeuge sowie die exakten Eingabedaten und Generatoren für die Questtabellen. Entpacke das Archiv und lies die enthaltene README für Build und Tests. Das Quellarchiv ist kein Paket zur direkten Installation durch einen Addon-Manager.
 
 Eigener PatataGuide-Code: **GPL-3.0-only**, siehe [LICENSE](./LICENSE). Die enthaltenen Fremddaten behalten ihre ursprünglichen Lizenzhinweise. Die Navigation von ZugZugGo und kostenpflichtige Guides sind nicht enthalten.
 
