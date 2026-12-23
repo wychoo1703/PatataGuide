@@ -1,6 +1,14 @@
-# PatataGuide – Feedback
+# PatataGuide – Downloads, Quellen und Feedback
 
 Hier sammeln wir Probleme und Verbesserungsvorschläge zu PatataGuide, dem Horde-Questguide für WoW Forever.
+
+## Öffentliche Beta und Quellcode
+
+Die erste öffentliche Beta ist **0.12.2**. Die [CurseForge-Projektseite](https://www.curseforge.com/wow/addons/patataguide) wird nach Freigabe durch CurseForge verfügbar. Für den Geländewegweiser wird [ZugZugGo](https://www.curseforge.com/wow/addons/zugzuggo) benötigt.
+
+Der vollständige [Quellstand 0.12.2](./PatataGuide-0.12.2-source.zip) enthält den lesbaren Lua-Code, Tests, Werkzeuge sowie die exakten Eingabedaten und Generatoren für die Questtabellen. Entpacke das Archiv und lies die enthaltene README für Build und Tests. Das Quellarchiv ist kein Paket zur direkten Installation durch einen Addon-Manager.
+
+Eigener PatataGuide-Code: **GPL-3.0-only**, siehe [LICENSE](./LICENSE). Die enthaltenen Fremddaten behalten ihre ursprünglichen Lizenzhinweise. Die Navigation von ZugZugGo und kostenpflichtige Guides sind nicht enthalten.
 
 ## Problem oder Idee melden
 
@@ -22,4 +30,4 @@ Der Bericht enthält die beim Öffnen erfasste Quest- und UI-Diagnose. Er wird n
 - **Bedienung:** Welche Einstellung, Fenstergröße oder Schriftgröße war betroffen?
 - **Ideen:** Was möchtest du erreichen, und wie würde die Änderung beim Spielen helfen?
 
-Dieses Repository dient dem Feedback. Es enthält keine fremden Addons und keine kostenpflichtigen Guides.
+Die Routen werden weiter erprobt. Es gibt keine Zusage einer nachgewiesen schnellsten oder vollständig lückenlosen 1–60-Route. Die Oberfläche und Guidehinweise sind derzeit überwiegend deutsch.
